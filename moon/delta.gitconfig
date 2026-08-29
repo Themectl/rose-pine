@@ -1,0 +1,23 @@
+# Delta theme for themectl — rose-pine/moon
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    dark = true
+    syntax-theme = TwoDark
+
+    minus-style                   = syntax "#45273b"
+    minus-emph-style              = syntax "#5e304c"
+    plus-style                    = syntax "#23403f"
+    plus-emph-style               = syntax "#2f5553"
+
+    line-numbers-minus-style      = "#eb6f92"
+    line-numbers-plus-style       = "#9ccfd8"
+    line-numbers-zero-style       = "#6e6a86"
+    line-numbers-left-style       = "#6e6a86"
+    line-numbers-right-style      = "#6e6a86"
+
+    file-style                    = "#e0def4"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#c4a7e7" box ul
+    hunk-header-line-number-style = "#c4a7e7"
+    commit-decoration-style       = bold box ul "#c4a7e7"
