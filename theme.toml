@@ -18,6 +18,29 @@ yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/ro
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine.theme.json" }
 
+[variants.default.palette]
+background = "#191724"
+foreground = "#e0def4"
+accent = "#c4a7e7"
+cursor = "#6e6a86"
+selection = "#403d52"
+black = "#26233a"
+red = "#eb6f92"
+green = "#31748f"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#ebbcba"
+white = "#e0def4"
+bright_black = "#908caa"
+bright_red = "#eb6f92"
+bright_green = "#31748f"
+bright_yellow = "#f6c177"
+bright_blue = "#9ccfd8"
+bright_magenta = "#c4a7e7"
+bright_cyan = "#ebbcba"
+bright_white = "#e0def4"
+
 [variants.dawn]
 appearance = "light"
 ghostty = { theme = "Rose Pine Dawn" }
@@ -28,6 +51,29 @@ yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/ro
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine-dawn.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-dawn.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-dawn.theme.json" }
 
+[variants.dawn.palette]
+background = "#faf4ed"
+foreground = "#575279"
+accent = "#907aa9"
+cursor = "#9893a5"
+selection = "#dfdad9"
+black = "#f2e9e1"
+red = "#b4637a"
+green = "#286983"
+yellow = "#ea9d34"
+blue = "#56949f"
+magenta = "#907aa9"
+cyan = "#d7827e"
+white = "#575279"
+bright_black = "#797593"
+bright_red = "#b4637a"
+bright_green = "#286983"
+bright_yellow = "#ea9d34"
+bright_blue = "#56949f"
+bright_magenta = "#907aa9"
+bright_cyan = "#d7827e"
+bright_white = "#575279"
+
 [variants.moon]
 wallpaper_sources = ["rose-pine/default"]
 ghostty = { theme = "Rose Pine Moon" }
@@ -37,3 +83,26 @@ vscode = { theme = "Rosé Pine Moon" }
 yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/rose-pine-moon.yazi/flavor.toml" }
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine-moon.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-moon.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-moon.theme.json" }
+
+[variants.moon.palette]
+background = "#232136"
+foreground = "#e0def4"
+accent = "#c4a7e7"
+cursor = "#6e6a86"
+selection = "#44415a"
+black = "#393552"
+red = "#eb6f92"
+green = "#3e8fb0"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#ea9a97"
+white = "#e0def4"
+bright_black = "#908caa"
+bright_red = "#eb6f92"
+bright_green = "#3e8fb0"
+bright_yellow = "#f6c177"
+bright_blue = "#9ccfd8"
+bright_magenta = "#c4a7e7"
+bright_cyan = "#ea9a97"
+bright_white = "#e0def4"
