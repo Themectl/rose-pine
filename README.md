@@ -18,7 +18,8 @@ themectl install https://github.com/themectl/rose-pine
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, zed, vscode | theme name only |
+| ghostty, helix, vscode | theme name only |
+| zed | [rose-pine/zed](https://github.com/rose-pine/zed) |
 | yazi | [rose-pine/yazi](https://github.com/rose-pine/yazi) |
 | rio | [rose-pine/rio-terminal](https://github.com/rose-pine/rio-terminal) |
 | windows-terminal | [rose-pine/windows-terminal](https://github.com/rose-pine/windows-terminal) |
