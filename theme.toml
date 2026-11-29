@@ -11,7 +11,7 @@ ghostty = { theme = "Rose Pine" }
 helix = { theme = "rose_pine" }
 zed = { theme = "Rosé Pine", source = "https://raw.githubusercontent.com/rose-pine/zed/v2.0.0/themes/rose-pine.json" }
 vscode = { theme = "Rosé Pine" }
-yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/rose-pine.yazi/flavor.toml" }
+yazi = { source = "https://raw.githubusercontent.com/rose-pine/yazi/c89d745573d4fcfe0550fe6646f9f9ab1c0e51db/flavors/rose-pine.yazi/flavor.toml" }
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine.theme.json" }
 
@@ -44,7 +44,7 @@ ghostty = { theme = "Rose Pine Dawn" }
 helix = { theme = "rose_pine_dawn" }
 zed = { theme = "Rosé Pine Dawn", source = "https://raw.githubusercontent.com/rose-pine/zed/v2.0.0/themes/rose-pine-dawn.json" }
 vscode = { theme = "Rosé Pine Dawn" }
-yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/rose-pine-dawn.yazi/flavor.toml" }
+yazi = { source = "https://raw.githubusercontent.com/rose-pine/yazi/c89d745573d4fcfe0550fe6646f9f9ab1c0e51db/flavors/rose-pine-dawn.yazi/flavor.toml" }
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine-dawn.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-dawn.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-dawn.theme.json" }
 
@@ -77,7 +77,7 @@ ghostty = { theme = "Rose Pine Moon" }
 helix = { theme = "rose_pine_moon" }
 zed = { theme = "Rosé Pine Moon", source = "https://raw.githubusercontent.com/rose-pine/zed/v2.0.0/themes/rose-pine-moon.json" }
 vscode = { theme = "Rosé Pine Moon" }
-yazi = { url = "https://github.com/rose-pine/yazi/raw/refs/heads/main/flavors/rose-pine-moon.yazi/flavor.toml" }
+yazi = { source = "https://raw.githubusercontent.com/rose-pine/yazi/c89d745573d4fcfe0550fe6646f9f9ab1c0e51db/flavors/rose-pine-moon.yazi/flavor.toml" }
 rio = { url = "https://github.com/rose-pine/rio-terminal/raw/refs/heads/main/rose-pine-moon.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-moon.scheme.json", theme_url = "https://raw.githubusercontent.com/rose-pine/windows-terminal/refs/heads/main/rose-pine-moon.theme.json" }
 
