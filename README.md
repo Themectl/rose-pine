@@ -10,9 +10,9 @@ themectl install https://github.com/themectl/rose-pine
 
 | variant | appearance |
 | --- | --- |
-| `rose-pine/default` | dark |
-| `rose-pine/moon` | dark |
-| `rose-pine/dawn` | light |
+| `rose-pine:default` | dark |
+| `rose-pine:moon` | dark |
+| `rose-pine:dawn` | light |
 
 ## Integrations
 

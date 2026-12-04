@@ -1,9 +1,8 @@
 #:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
 
-[defaults]
 appearance = "dark"
 
-[defaults.vscode]
+[vscode]
 extensions = ["mvllow.rose-pine"]
 
 [variants.default]
@@ -72,7 +71,6 @@ bright_cyan = "#d7827e"
 bright_white = "#575279"
 
 [variants.moon]
-wallpaper_sources = ["rose-pine/default"]
 ghostty = { theme = "Rose Pine Moon" }
 helix = { theme = "rose_pine_moon" }
 zed = { theme = "Rosé Pine Moon", source = "https://raw.githubusercontent.com/rose-pine/zed/v2.0.0/themes/rose-pine-moon.json" }
